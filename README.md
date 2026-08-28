@@ -1,4 +1,4 @@
-# Hi, I'm Alex Hess
+# Alex Hess
 
 **Computer Science student at the University of Utah building reliable software across cybersecurity, automation, data, and hardware.**
 

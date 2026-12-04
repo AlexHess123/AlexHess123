@@ -1,22 +1,12 @@
 # Alex Hess
 
-I build AI workflows, agent evaluation tools, and applications that turn messy inputs into something people can use.
+I build AI-assisted document workflows and full-stack applications that turn messy inputs into something people can use.
 
 I'm a Computer Science student at the **University of Utah**, graduating **May 2028**. My interests are AI product engineering, software security, and automation. I like working directly with users, tracing failures, and testing what a system actually does.
 
 [Email](mailto:hessalex02@gmail.com) · [LinkedIn](https://www.linkedin.com/in/alexhess123/) · [Project walkthroughs](projects/README.md)
 
 ## Start with these projects
-
-### [Agent Boundary Lab](https://github.com/AlexHess123/agent-boundary-lab)
-
-**Local tool-calling agents, adversarial documents, and state-based evaluation.**
-
-A Qwen2.5 7B agent receives a maintenance task and an untrusted note. A separate approval gate checks requested changes, while an evaluator records tool calls and independently reads back the simulated system's state. The project separates unauthorized actions, actual state changes, and legitimate task completion.
-
-The repository includes the agent loop, signed approval gate, SQLite replay ledger, regression tests, and historical synthetic experiment traces. It is a controlled simulation, not a production security guarantee. [Read the experiment and its limitations](https://github.com/AlexHess123/agent-boundary-lab/blob/main/docs/results.md).
-
-`Python` · `Ollama / Qwen` · `Tool calling` · `Evals` · `SQLite` · `Docker` · `pytest`
 
 ### [ACORD document automation — project overview](projects/acord-automation.md)
 

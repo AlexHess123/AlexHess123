@@ -12,4 +12,4 @@ Helped develop and stabilize an AI-powered content-operations application suppor
 
 ## Upcoming university research
 
-Accepted a paid undergraduate research position with Professor Stefan Nagy in the University of Utah FUTURES Lab for Spring 2027. The planned direction concerns AI-assisted modification of binary executables and comparison with existing rewriting tools. This is separate from my personal Agent Boundary Lab. No completed university research, publication, or binary-rewriting result is claimed.
+Accepted a paid undergraduate research position with Professor Stefan Nagy in the University of Utah FUTURES Lab for Spring 2027. The planned direction concerns AI-assisted modification of binary executables and comparison with existing rewriting tools. No completed university research, publication, or binary-rewriting result is claimed.

@@ -2,7 +2,6 @@
 
 | Project | What to inspect |
 |---|---|
-| [Agent Boundary Lab](https://github.com/AlexHess123/agent-boundary-lab) | Tool-agent loop, authorization checks, state-based evaluation, regression tests, and historical synthetic traces |
 | [ACORD automation](acord-automation.md) | Backend + Claude API document workflow, field mapping, human review, and evaluation approach; company code remains private |
 | [CVE Signal](https://github.com/AlexHess123/cve-signal) | User-facing dashboard, public API ingestion, deterministic explanations, failure handling, tests, and recorded walkthrough |
 | [Signal Scout](https://github.com/AlexHess123/signal-scout) | Event aggregation, selective notifications, persistent evaluation, and a synthetic runnable example |

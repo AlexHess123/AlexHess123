@@ -36,6 +36,10 @@ Aggregates fragmented public market events, scores them, emits selective alerts,
 
 `Python` · `Data pipelines` · `Public APIs` · `Simulation` · `Audit trails`
 
+## Planned work
+
+**Agent Boundary Lab — planned project.** I am interested in exploring how tool-using AI agents respond to untrusted inputs and how to evaluate their behavior. I have not started this research or run experiments, and I am not claiming results.
+
 ## Experience and current learning
 
 - **Software Engineering Intern, Banker Wealth & Insurance:** application development, founder collaboration, and AI-assisted document workflows.

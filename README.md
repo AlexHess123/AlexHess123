@@ -1,88 +1,66 @@
 # Alex Hess
 
-**Computer Science student at the University of Utah building reliable software across cybersecurity, automation, data, and hardware.**
+I build AI workflows, agent evaluation tools, and applications that turn messy inputs into something people can use.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Alex_Hess-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alexhess123/)
-[![Email](https://img.shields.io/badge/Email-hessalex02%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:hessalex02@gmail.com)
+I'm a Computer Science student at the **University of Utah**, graduating **May 2028**. My interests are AI product engineering, software security, and automation. I like working directly with users, tracing failures, and testing what a system actually does.
 
-## About Me
+[Email](mailto:hessalex02@gmail.com) · [LinkedIn](https://www.linkedin.com/in/alexhess123/) · [Project walkthroughs](projects/README.md)
 
-- Pursuing a B.S. in Computer Science at the University of Utah, expected April 2028
-- Interested in cybersecurity, software engineering, API integrations, and workflow automation
-- Experienced with turning public data into explainable tools and improving partially built applications
-- Currently seeking Summer 2027 software engineering and cybersecurity internships
+## Start with these projects
 
-## Technical Skills
+### [Agent Boundary Lab](https://github.com/AlexHess123/agent-boundary-lab)
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
-![C%23](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?logo=postgresql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=111)
-![.NET](https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white)
+**Local tool-calling agents, adversarial documents, and state-based evaluation.**
 
-## Featured Projects
+A Qwen2.5 7B agent receives a maintenance task and an untrusted note. A separate approval gate checks requested changes, while an evaluator records tool calls and independently reads back the simulated system's state. The project separates unauthorized actions, actual state changes, and legitimate task completion.
+
+The repository includes the agent loop, signed approval gate, SQLite replay ledger, regression tests, and historical synthetic experiment traces. It is a controlled simulation, not a production security guarantee. [Read the experiment and its limitations](https://github.com/AlexHess123/agent-boundary-lab/blob/main/docs/results.md).
+
+`Python` · `Ollama / Qwen` · `Tool calling` · `Evals` · `SQLite` · `Docker` · `pytest`
+
+### [ACORD document automation — project overview](projects/acord-automation.md)
+
+**An AI workflow inside an insurance application.**
+
+At Banker Wealth & Insurance, I worked on a flow from uploaded insurance documents through a backend and the Claude API to populated ACORD PDFs for user review. I iterated on field mapping with example documents and reference forms, using automated field comparisons and manual checks. I also worked directly with the founder on requirements and React/TypeScript features.
+
+This is a public architecture-level description. Company source code, insurance documents, prompts, and customer data are not published here. It is a document-processing workflow, not a claim of an autonomous agent or a fine-tuned local model.
+
+`Claude API` · `React` · `TypeScript` · `Backend integration` · `PDF workflows` · `Evaluation`
 
 ### [CVE Signal](https://github.com/AlexHess123/cve-signal)
 
-Python and Streamlit vulnerability-intelligence dashboard that normalizes public NIST NVD,
-CISA KEV, and FIRST EPSS data into an explainable 0-100 triage queue. Includes resilient
-fallbacks, filtering, CSV export, Plotly visualizations, typed modules, and automated tests.
+**A vulnerability dashboard with explainable prioritization and visible failure behavior.**
 
-`Python` `Streamlit` `REST APIs` `Plotly` `pytest` `Ruff`
+Combines NIST NVD, CISA KEV, and FIRST EPSS data into a transparent triage queue. Includes source health, retries, normalization, per-signal explanations, filtering, CSV export, and a clearly labeled historical sample mode. The scoring and explanations are deterministic; this project does not use an LLM.
 
-### Algorithmic Paper-Trading Bot
+[Dashboard and walkthrough](https://github.com/AlexHess123/cve-signal#demo) · [Tests](https://github.com/AlexHess123/cve-signal/tree/main/tests)
 
-Paper-only Python research platform using the Alpaca API, technical indicators, risk controls,
-backtesting, shadow-mode evaluation, and performance reporting. The operational repository
-remains private because it contains deployment configuration and security-sensitive research
-artifacts.
-
-`Python` `Alpaca API` `Backtesting` `Automated Testing` `Risk Controls`
+`Python` · `Streamlit` · `REST APIs` · `Plotly` · `pytest`
 
 ### [Signal Scout](https://github.com/AlexHess123/signal-scout)
 
-Real-time prediction-market intelligence pipeline that aggregates public market activity,
-scores high-signal events, delivers selective alerts, and evaluates results through a durable
-audit trail. It is a decision-support project and does not place trades.
+**A data pipeline with feedback and outcome auditing.**
 
-`Python` `Public APIs` `Data Pipelines` `Automation` `Fly.io`
+Aggregates fragmented public market events, scores them, emits selective alerts, and records decisions for later evaluation. Includes a credential-free synthetic mode, persistent audit reporting, and tests. It is a rule-based research tool, not an LLM agent, trading service, or claim of investment performance.
 
-### Raspberry Pi Beverage Dispenser
+`Python` · `Data pipelines` · `Public APIs` · `Simulation` · `Audit trails`
 
-Automated beverage dispenser integrating a Raspberry Pi touchscreen interface, recipe
-management, a custom pump-controller PCB, and peristaltic-pump automation. The project combines
-software, electronics, power distribution, and physical-system testing.
+## Experience and current learning
 
-`Python` `Raspberry Pi` `GPIO` `Hardware Automation` `UI`
+- **Software Engineering Intern, Banker Wealth & Insurance:** application development, founder collaboration, and AI-assisted document workflows.
+- **Independent development:** helped stabilize an AI-powered content-operations application supporting ServiceNow events. [Short overview](projects/product-work.md).
+- **Incoming paid Undergraduate Research Assistant, University of Utah FUTURES Lab, Spring 2027:** working with Professor Stefan Nagy. Planned work examines AI-assisted changes to compiled programs and comparison with existing binary-rewriting tools. This appointment is upcoming; I am reading background papers and do not claim completed research results.
 
-## Additional Projects
+## Other things I've built
 
-- **Spreadsheet Engine** - C#/.NET application with formula evaluation, dependency tracking,
-  automatic recalculation, circular-dependency detection, persistence, and automated tests.
-- **Markov Chain Text Generator** - Java application using Markov chains and hash tables to
-  model word sequences and generate configurable text.
-- **LavaBird** - JavaScript Flappy Bird-inspired browser game featuring collision detection,
-  obstacle generation, score tracking, and restart functionality.
+- **Spreadsheet Engine:** C#/.NET formula evaluation, dependency tracking, circular-dependency detection, persistence, and tests.
+- **Raspberry Pi Beverage Dispenser:** touchscreen controls, recipe management, pump automation, and hardware/software testing.
 
-Coursework source repositories remain private to respect academic-integrity requirements.
+Coursework source and private operational projects remain private. I use AI coding tools in my development process; project descriptions distinguish implemented behavior, measured observations, and planned work.
 
-## Experience
+## Tools I work with
 
-I have worked on an AI-powered content-operations application supporting ServiceNow events,
-where I helped diagnose defects, stabilize AI-generated code, and improve content-governance,
-repository-management, and distribution workflows.
+Python, TypeScript/JavaScript, C#, Java, C++, SQL · React, Angular/Ionic, .NET, Streamlit · Claude API, Ollama · Firebase, Git, pytest, REST APIs
 
-## Current Focus
-
-- Building security-minded applications with clear testing and documentation
-- Learning more about secure web architecture and scalable application workflows
-- Preparing for software engineering and cybersecurity internship opportunities
-
----
-
-I'm always interested in learning from other developers and contributing to practical,
-well-scoped software projects.
+I'm interested in AI product engineering and software opportunities where I can work closely with a small team and contribute to useful, testable systems.

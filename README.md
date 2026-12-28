@@ -51,7 +51,7 @@ Aggregates fragmented public market events, scores them, emits selective alerts,
 - **Spreadsheet Engine:** C#/.NET formula evaluation, dependency tracking, circular-dependency detection, persistence, and tests.
 - **Raspberry Pi Beverage Dispenser:** touchscreen controls, recipe management, pump automation, and hardware/software testing.
 
-Coursework source and private operational projects remain private. I use AI coding tools in my development process; project descriptions distinguish implemented behavior, measured observations, and planned work.
+Most coursework source and private operational projects remain private. I use AI coding tools in my development process; project descriptions distinguish implemented behavior, measured observations, and planned work.
 
 ## Tools I work with
 

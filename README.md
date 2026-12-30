@@ -1,60 +1,56 @@
 # Alex Hess
 
-I build AI-assisted document workflows and full-stack applications that turn messy inputs into something people can use.
+I'm a Computer Science student at the **University of Utah** (graduating **May 2028**) focused on **cybersecurity and AI**. I build security tools and AI-assisted software, and I like testing what a system actually does.
 
-I'm a Computer Science student at the **University of Utah**, graduating **May 2028**. My interests are AI product engineering, software security, and automation. I like working directly with users, tracing failures, and testing what a system actually does.
+In January 2027 I start as a paid Undergraduate Research Assistant in the university's FUTURES Lab.
 
-[Email](mailto:hessalex02@gmail.com) · [LinkedIn](https://www.linkedin.com/in/alexhess123/) · [Project walkthroughs](projects/README.md)
+[Email](mailto:hessalex02@gmail.com) · [LinkedIn](https://www.linkedin.com/in/alexhess123/) · [More about my projects](projects/README.md)
 
-## Start with these projects
+## Projects
 
-### [ACORD document automation — project overview](projects/acord-automation.md)
+### [Trail Cloak](https://github.com/AlexHess123/trail-cloak)
 
-**An AI workflow inside an insurance application.**
+**Prove your distance, not your route.**
 
-At Banker Wealth & Insurance, I worked on a flow from uploaded insurance documents through a backend and the Claude API to populated ACORD PDFs for user review. I iterated on field mapping with example documents and reference forms, using automated field comparisons and manual checks. I also worked directly with the founder on requirements and React/TypeScript features.
+A zero-knowledge proof prototype that started as my cryptography course project. The verifier learns that a GPS recording meets a distance goal, but never receives the coordinates. On a real 62-point walk, proving took about 9 seconds and checking took about 39 milliseconds.
 
-This is a public architecture-level description. Company source code, insurance documents, prompts, and customer data are not published here. It is a document-processing workflow, not a claim of an autonomous agent or a fine-tuned local model.
-
-`Claude API` · `React` · `TypeScript` · `Backend integration` · `PDF workflows` · `Evaluation`
+`Circom` · `snarkjs` · `Python` · `JavaScript` · `Zero-knowledge proofs`
 
 ### [CVE Signal](https://github.com/AlexHess123/cve-signal)
 
-**A vulnerability dashboard with explainable prioritization and visible failure behavior.**
+**A dashboard that helps decide which vulnerabilities to look at first.**
 
-Combines NIST NVD, CISA KEV, and FIRST EPSS data into a transparent triage queue. Includes source health, retries, normalization, per-signal explanations, filtering, CSV export, and a clearly labeled historical sample mode. The scoring and explanations are deterministic; this project does not use an LLM.
-
-[Dashboard and walkthrough](https://github.com/AlexHess123/cve-signal#demo) · [Tests](https://github.com/AlexHess123/cve-signal/tree/main/tests)
+Combines live data from NIST NVD, CISA KEV and FIRST EPSS, then ranks each vulnerability with a score you can inspect. Handles source failures with retries and a labeled sample mode. [Watch the walkthrough](https://github.com/AlexHess123/cve-signal#demo).
 
 `Python` · `Streamlit` · `REST APIs` · `Plotly` · `pytest`
 
 ### [Signal Scout](https://github.com/AlexHess123/signal-scout)
 
-**A data pipeline with feedback and outcome auditing.**
+**A market-alert pipeline that checks whether its own alerts were right.**
 
-Aggregates fragmented public market events, scores them, emits selective alerts, and records decisions for later evaluation. Includes a credential-free synthetic mode, persistent audit reporting, and tests. It is a rule-based research tool, not an LLM agent, trading service, or claim of investment performance.
+Groups scattered public trades into events, scores them, sends selected alerts, and records the outcomes for later review. Try it without credentials using simulated data.
 
-`Python` · `Data pipelines` · `Public APIs` · `Simulation` · `Audit trails`
+`Python` · `Data pipelines` · `Public APIs` · `Simulation`
 
-## Planned work
+### Agent Boundary Lab (in development, private)
 
-**Agent Boundary Lab — planned project.** I am interested in exploring how tool-using AI agents respond to untrusted inputs and how to evaluate their behavior. I have not started this research or run experiments, and I am not claiming results.
+An early prototype that tests whether a separate approval check can stop an AI agent from making unauthorized changes after it reads malicious instructions. It uses a local model and a simulated controller.
 
-## Experience and current learning
+## Experience
 
-- **Software Engineering Intern, Banker Wealth & Insurance:** application development, founder collaboration, and AI-assisted document workflows.
-- **Independent development:** helped stabilize an AI-powered content-operations application supporting ServiceNow events. [Short overview](projects/product-work.md).
-- **Incoming paid Undergraduate Research Assistant, University of Utah FUTURES Lab, Spring 2027:** working with Professor Stefan Nagy. Planned work examines AI-assisted changes to compiled programs and comparison with existing binary-rewriting tools. This appointment is upcoming; I am reading background papers and do not claim completed research results.
+- **Undergraduate Research Assistant, FUTURES Lab, University of Utah (starting January 2027).** Working with Professor Stefan Nagy on how well AI can modify compiled programs, compared with existing binary-rewriting tools.
+- **Software Engineering Intern, Banker Wealth & Insurance.** Built an [AI workflow that fills in insurance forms](projects/acord-automation.md) from uploaded documents using the Claude API, plus React and TypeScript features. Worked directly with the founder.
+- **Independent developer.** Helped stabilize an AI-powered content application supporting ServiceNow events. [Overview](projects/product-work.md).
 
-## Other things I've built
+## Also built
 
-- **Spreadsheet Engine:** C#/.NET formula evaluation, dependency tracking, circular-dependency detection, persistence, and tests.
-- **Raspberry Pi Beverage Dispenser:** touchscreen controls, recipe management, pump automation, and hardware/software testing.
+- **Spreadsheet Engine:** formula evaluation, dependency tracking and circular-reference detection in C#/.NET.
+- **Raspberry Pi Beverage Dispenser:** touchscreen controls, recipes and pump automation.
 
-Most coursework source and private operational projects remain private. I use AI coding tools in my development process; project descriptions distinguish implemented behavior, measured observations, and planned work.
+## Tools
 
-## Tools I work with
+**Languages:** Python, TypeScript/JavaScript, C#, Java, C++, SQL<br>
+**Frameworks:** React, Angular/Ionic, .NET, Streamlit<br>
+**AI and platforms:** Claude API, Ollama, Firebase, Git, pytest
 
-Python, TypeScript/JavaScript, C#, Java, C++, SQL · React, Angular/Ionic, .NET, Streamlit · Claude API, Ollama · Firebase, Git, pytest, REST APIs
-
-I'm interested in AI product engineering and software opportunities where I can work closely with a small team and contribute to useful, testable systems.
+I use AI coding tools, including Claude and Codex, in my development process. Most coursework and client code is private.

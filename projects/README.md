@@ -1,14 +1,11 @@
-# Project walkthroughs
+# More about my projects
 
-| Project | What to inspect |
+| Project | What to look at |
 |---|---|
-| [ACORD automation](acord-automation.md) | Backend + Claude API document workflow, field mapping, human review, and evaluation approach; company code remains private |
-| [CVE Signal](https://github.com/AlexHess123/cve-signal) | User-facing dashboard, public API ingestion, deterministic explanations, failure handling, tests, and recorded walkthrough |
-| [Signal Scout](https://github.com/AlexHess123/signal-scout) | Event aggregation, selective notifications, persistent evaluation, and a synthetic runnable example |
-| [Other product work](product-work.md) | Founder collaboration, application development, and scope of private projects |
+| [Trail Cloak](https://github.com/AlexHess123/trail-cloak) | Zero-knowledge circuits, threat model, benchmarks and the course report |
+| [CVE Signal](https://github.com/AlexHess123/cve-signal) | Live dashboard, explainable scoring, failure handling, tests and a video walkthrough |
+| [Signal Scout](https://github.com/AlexHess123/signal-scout) | Event grouping, selective alerts, outcome tracking and a runnable simulation |
+| [ACORD automation](acord-automation.md) | Overview of an AI document workflow built at Banker Wealth & Insurance |
+| [Other product work](product-work.md) | Work with founders and clients |
 
-These projects have different scopes. A rules-based pipeline is not labeled as an autonomous AI agent. Historical experiment results are not treated as production reliability claims. Private code and most coursework are not included in this public portfolio.
-
-## Planned work
-
-Agent Boundary Lab is a future project, not completed research. No experiments or findings are claimed. My Spring 2027 university research appointment is also incoming.
+**Agent Boundary Lab** is in development and private. It is a personal project, separate from my university research, which starts in January 2027.

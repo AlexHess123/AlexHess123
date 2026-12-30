@@ -17,7 +17,7 @@ flowchart LR
     PDF --> REVIEW[User reviews and corrects output]
 ```
 
-The model call happens through the backend. This workflow uses the Claude API, not Qwen, local model inference, or model fine-tuning. The public description does not claim autonomous tool selection or agent memory.
+The model call happens through the backend.
 
 ## My contribution
 
@@ -26,7 +26,7 @@ The model call happens through the backend. This workflow uses the Claude API, n
 - Evaluated generated fields through automated comparisons and manual review, using errors to guide changes.
 - Developed React/TypeScript features and worked directly with the founder to clarify requirements and refine workflows.
 
-The broader existing application uses Angular/Ionic/TypeScript and Firebase; the web work uses React/TypeScript. This summary does not imply I created all of the existing application.
+The broader existing application uses Angular/Ionic/TypeScript and Firebase; the web work uses React/TypeScript. I contributed to that application rather than building all of it.
 
 ## The difficult part
 
@@ -37,8 +37,8 @@ An output can look complete while information is assigned to the wrong field. I 
 - Extracting a value and assigning it to the correct destination are separate problems.
 - Reference examples make mapping failures easier to diagnose.
 - A completed PDF is not proof that its information is correct.
-- Human review is part of the workflow, not a claim of guaranteed accuracy.
+- Human review has to be part of the workflow.
 
 ## Scope
 
-No measured accuracy percentage, processing-time improvement, production adoption, or cost saving is claimed here. The workflow is not medical decision support. Public demonstrations, if added later, should use synthetic documents and identify any mocked steps.
+I haven't published accuracy, time-saving or adoption figures. Company code, prompts, forms and customer data stay private.
